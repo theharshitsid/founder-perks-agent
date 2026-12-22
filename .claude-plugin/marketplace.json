@@ -2,7 +2,7 @@
   "name": "founder-perks-agent",
   "description": "Founder Perks Agent: find startup grants, credits and accelerators you qualify for, draft applications, and fill forms for you to submit.",
   "owner": {
-    "name": "Harshitsid"
+    "name": "theharshitsid"
   },
   "plugins": [
     {

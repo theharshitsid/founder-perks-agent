@@ -1,6 +1,6 @@
 ---
 name: update-project
-description: Fold new information about the startup into its memory files (profile/project.md, features.md, updates.md). Sources are the product repo's recent commits, notes in inbox/, and anything the founder says. Use when the founder shares product news, metrics, milestones, funding or a program outcome, or asks to refresh the profile.
+description: "Fold new information about the startup into its memory files (profile/project.md, features.md, updates.md). Sources are the product repo's recent commits, notes in inbox/, and anything the founder says. Use when the founder shares product news, metrics, milestones, funding or a program outcome, or asks to refresh the profile."
 ---
 
 # Update project memory

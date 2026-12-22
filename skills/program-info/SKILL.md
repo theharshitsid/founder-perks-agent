@@ -1,6 +1,6 @@
 ---
 name: program-info
-description: Answer a founder's question about any startup program (AWS Activate, Mixpanel for Startups, an accelerator, a government grant): what it gives, who qualifies, how to apply, catches, and whether this startup fits. Use when the founder names a program or company and asks about it, compares programs, or asks "can I get credits from X?".
+description: "Answer a founder's question about any startup program (AWS Activate, Mixpanel for Startups, an accelerator, a government grant): what it gives, who qualifies, how to apply, catches, and whether this startup fits. Use when the founder names a program or company and asks about it, compares programs, or asks \"can I get credits from X?\"."
 ---
 
 # Program info

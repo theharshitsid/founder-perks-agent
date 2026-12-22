@@ -1,6 +1,6 @@
 ---
 name: draft-application
-description: Draft answers to a grant, credits or accelerator application using only facts from the startup's profile, written so they read as the founder's own words. Use when the founder asks to draft, write, improve or prepare an application. Argument is the program slug from grants/tracker.md, or a program name.
+description: "Draft answers to a grant, credits or accelerator application using only facts from the startup's profile, written so they read as the founder's own words. Use when the founder asks to draft, write, improve or prepare an application. Argument is the program slug from grants/tracker.md, or a program name."
 ---
 
 # Draft an application

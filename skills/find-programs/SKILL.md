@@ -1,6 +1,6 @@
 ---
 name: find-programs
-description: Find grants, cloud and AI credits, software perks and accelerators the startup qualifies for, using the startupcredits.fyi directory plus web search. Verifies each on its official page, scores fit against the profile, and updates grants/tracker.md. Use when the founder asks what they qualify for, to find or refresh programs, or for suggestions.
+description: "Find grants, cloud and AI credits, software perks and accelerators the startup qualifies for, using the startupcredits.fyi directory plus web search. Verifies each on its official page, scores fit against the profile, and updates grants/tracker.md. Use when the founder asks what they qualify for, to find or refresh programs, or for suggestions."
 ---
 
 # Find programs

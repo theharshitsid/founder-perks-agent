@@ -10,13 +10,15 @@ This folder is the memory of Founder Perks Agent. It finds grants, credits and a
 | `profile/features.md` | Product features, one line each, with ship dates |
 | `profile/updates.md` | Dated log of changes, newest first |
 | `profile/search.md` | Regions, kinds of funding, fit rules, programs already applied to |
+| `profile/stack.md` | Vendors the product uses, plan and monthly spend |
+| `grants/ledger.md` | Credits won: value, expiry, conditions that keep them |
 | `inbox/` | Raw notes the founder drops in |
 | `grants/tracker.md` | One row per program: status, deadline, fit |
 | `grants/<slug>.md` | One program's details: eligibility, amount, questions, sources |
 | `applications/<slug>/draft.md` | Draft answers for one program |
 
 ## Skills
-`setup`, `find-programs`, `program-info`, `update-project`, `draft-application`, `fill-form`, `weekly-run`.
+`setup`, `scan-stack`, `find-programs`, `program-info`, `update-project`, `draft-application`, `fill-form`, `perks-ledger`, `weekly-run`.
 
 ## Rules
 

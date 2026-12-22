@@ -5,10 +5,17 @@ description: "Find grants, cloud and AI credits, software perks and accelerators
 
 # Find programs
 
-Follow the rules in `profile/rules.md` throughout. If that file doesn't exist, run the `setup` skill first.
+**Before anything else, check the workspace.** If `profile/project.md` is missing, run the `setup` skill and stop. Otherwise, create any of these that are missing by copying from this plugin's `skills/setup/templates/` folder (`../setup/templates/` from this file), and tell the founder in one line which you added:
+- `workspace-rules.md` → `profile/rules.md`
+- `stack.md` → `profile/stack.md`
+- `ledger.md` → `grants/ledger.md`
+
+Never change files that already exist. Then follow the rules in `profile/rules.md` throughout.
 
 ## 1. Load context
-Read `profile/project.md`, `profile/features.md`, `profile/search.md` and `grants/tracker.md`.
+Read `profile/project.md`, `profile/features.md`, `profile/search.md`, `profile/stack.md`, `grants/tracker.md` and `grants/ledger.md`.
+
+If `profile/stack.md` is empty and a product repo is on record, offer `scan-stack` first. Matching by real usage finds better programs and avoids new-customer-only offers the startup can't get.
 
 If `profile/project.md` doesn't exist, run the `setup` skill first. If the legal and eligibility facts are still `TODO` (country, incorporation date, funding raised, investors), ask for them in one message. Without them every fit score is a guess.
 
@@ -34,7 +41,7 @@ startupcredits.fyi tracks 250+ credit programs, each checked against its officia
    - `limit`: 100
 
    It returns two lists: programs the startup can apply to directly, and programs that need its investor or accelerator.
-2. **`search_programs`** for anything in the profile that the eligibility check doesn't cover: each cloud, AI and tool provider the startup uses (e.g. `query: "postgres"`, `"gpu"`, `"openai"`).
+2. **`search_programs`** for each vendor in `profile/stack.md` (or the providers named in the profile), e.g. `query: "postgres"`, `"gpu"`, `"openai"`. A vendor marked `paid` in the stack rules out offers for new customers only.
 3. **`get_program`** for every candidate you'll keep. It returns the tiers, the exact eligibility rules, how to apply, regions, notes and the date it was verified.
 
 If the MCP server isn't available, fetch `https://startupcredits.fyi/deals.json` (all programs) or `https://startupcredits.fyi/apply.md` (the "apply directly" list) instead. One program's page is `https://startupcredits.fyi/md/deals/<slug>.md`.
@@ -62,6 +69,7 @@ Record the following in `grants/<slug>.md`, using `grants/_template.md`:
 - eligibility rules, word for word where short
 - what the application asks, if the page shows it
 - conditions after approval, e.g. "must send data within 90 days"
+- timing: one per company or not, the age cutoff date, and what clock starts on approval
 - official URL, the startupcredits.fyi link, and today's date as `Checked`
 
 Drop a program if:
@@ -86,6 +94,7 @@ Put the reason in the grant file and mark unsure rules `[CHECK: ...]`.
 Keep it short:
 - **Funnel:** one line, e.g. "N found → N dropped (why) → N added".
 - **Best fits first:** name, value, deadline, one-line reason.
+- **Order to apply:** a short numbered list. Put age cutoffs and deadlines first, then quick wins for tools already in use. Last come programs worth waiting for, each with the reason (e.g. "an accelerator in March would open the $100k tier").
 - **Due soon:** deadlines in the next 30 days.
 - **Unlocks:** facts that would open more programs, e.g. "an accelerator would open 40 partner-only programs", or "incorporating opens programs for companies under 2 years old".
 - **Next step:** offer to draft or fill the top one.

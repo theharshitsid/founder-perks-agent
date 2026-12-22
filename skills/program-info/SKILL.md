@@ -5,7 +5,12 @@ description: "Answer a founder's question about any startup program (AWS Activat
 
 # Program info
 
-Follow the rules in `profile/rules.md` throughout. If that file doesn't exist, run the `setup` skill first.
+**Before anything else, check the workspace.** If `profile/project.md` is missing, run the `setup` skill and stop. Otherwise, create any of these that are missing by copying from this plugin's `skills/setup/templates/` folder (`../setup/templates/` from this file), and tell the founder in one line which you added:
+- `workspace-rules.md` → `profile/rules.md`
+- `stack.md` → `profile/stack.md`
+- `ledger.md` → `grants/ledger.md`
+
+Never change files that already exist. Then follow the rules in `profile/rules.md` throughout.
 
 Answer from sources, never from memory. Program terms change often.
 

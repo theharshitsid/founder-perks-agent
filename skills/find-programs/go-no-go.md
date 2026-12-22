@@ -24,7 +24,14 @@ These don't stop you applying, but they cost something. The founder should know 
 - **Deadline.** Count working days left, including time for the founder to review.
 - **Attachments.** For example a deck, a pitch video, or proof of incorporation.
 
-## 4. Honesty check
+## 4. Timing and order
+A "yes" can still be the wrong move today.
+- **Age cutoffs.** If the startup qualifies now but will pass an age limit (e.g. "under 2 years"), work out the date it stops qualifying. Use the day before as the deadline, e.g. `2027-03-09 (age cutoff)`.
+- **One-time offers.** Many programs allow one offer per company. Some count earlier credits against a later, bigger tier. Check the program's notes. If the founder expects an investor or accelerator soon, and that would open a bigger tier of the same program, say so and let them choose whether to wait.
+- **Clocks that start on approval.** If credits expire 12 months after approval, or a condition is due within 90 days, apply when the startup can actually use them. An unused year of credits is a lost offer.
+- **Switching costs.** Credits for a vendor the startup doesn't use are only worth it if moving there is realistic. Say what the move involves.
+
+## 5. Honesty check
 If the founder would have to stretch a fact to qualify, it's a no. Examples:
 - calling a product line a separate company;
 - rounding the company age down;

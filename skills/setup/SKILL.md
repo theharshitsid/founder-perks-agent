@@ -8,7 +8,7 @@ description: "Set up a founder's workspace for Founder Perks Agent. Interviews t
 The workspace is the folder Claude Code is running in. Everything the agent knows about the startup lives there as plain files, so every run starts from the same memory.
 
 ## 1. Check what exists
-If `profile/project.md` already exists, don't overwrite anything. Tell the founder setup is done, and offer `update-project` to change facts.
+If `profile/project.md` already exists, the workspace is set up. Don't overwrite anything, but add any template from step 2 whose target file is missing. That's how a workspace from an older version gets new files such as `profile/rules.md`, `profile/stack.md` and `grants/ledger.md`. If the workspace root has an older rules file from version 0.1, move its contents into `profile/rules.md`. Then tell the founder what was added, offer `update-project` to change facts, and stop.
 
 ## 2. Copy the templates
 Copy every file from the `templates/` folder next to this SKILL.md into the workspace:
@@ -18,6 +18,8 @@ Copy every file from the `templates/` folder next to this SKILL.md into the work
 | `workspace-rules.md` | `profile/rules.md` |
 | `project.md`, `features.md`, `updates.md`, `search.md` | `profile/` |
 | `tracker.md` | `grants/tracker.md` |
+| `ledger.md` | `grants/ledger.md` |
+| `stack.md` | `profile/stack.md` |
 | `grant.md` | `grants/_template.md` |
 | (none) | create empty `applications/` and `inbox/` (with a one-line `inbox/README.md`: "Drop notes, metrics and release notes here.") |
 
@@ -42,7 +44,7 @@ Wait for the answers.
 - Fill `profile/project.md` and `profile/search.md` with the answers. Every field gets a source in brackets, e.g. `(founder, 2026-12-23)`.
 - Unanswered fields stay `TODO`. Never fill them with a guess.
 - Anything from question 11 goes under **Never disclose** in `project.md`.
-- If a product repo was given, run the `update-project` skill to fill `features.md` from it.
+- If a product repo was given, run `scan-stack` to record the vendors it uses, then `update-project` to fill `features.md` from its history.
 - Add the first entry to `profile/updates.md` with today's date.
 
 ## 5. Offer the first search

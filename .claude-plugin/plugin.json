@@ -1,6 +1,6 @@
 {
   "name": "founder-perks-agent",
-  "version": "0.1.1",
+  "version": "0.2.0",
   "description": "An agent for founders: finds grants, cloud/AI credits and accelerators you qualify for, keeps a memory of your startup, drafts applications in plain language, and fills forms for you to review and submit.",
   "author": {
     "name": "theharshitsid",

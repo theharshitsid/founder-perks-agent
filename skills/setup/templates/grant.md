@@ -20,5 +20,14 @@ Fields, questions, word limits, attachments.
 Why, against `profile/project.md`.
 - [CHECK: any rule we're unsure about]
 
+## Timing
+- **One per company:** yes / no / unknown. Does taking it now block or shrink a bigger tier later?
+- **Age cutoff:** the date the startup stops qualifying, if any.
+- **Clock starts on approval:** e.g. "credits expire 12 months after approval", "send data within 90 days".
+
+## After approval
+Conditions that keep the credits, each with how to meet it.
+- 
+
 ## Notes
-Conditions after approval (e.g. "must send data within 90 days"), gotchas.
+Gotchas.

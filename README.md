@@ -15,7 +15,7 @@ Program data comes from [startupcredits.fyi](https://startupcredits.fyi). It tra
 In Claude Code:
 
 ```
-/plugin marketplace add Harshitsid/founder-perks-agent
+/plugin marketplace add theharshitsid/founder-perks-agent
 /plugin install founder-perks-agent@founder-perks-agent
 ```
 

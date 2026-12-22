@@ -1,6 +1,6 @@
-# Startup credits agent
+# Founder Perks Agent
 
-This folder is the memory of a startup credits agent. It finds grants, credits and accelerators this startup qualifies for, keeps the startup's profile current, drafts applications, and fills forms for the founder to submit.
+This folder is the memory of Founder Perks Agent. It finds grants, credits and accelerators this startup qualifies for, keeps the startup's profile current, drafts applications, and fills forms for the founder to submit.
 
 ## Layout
 

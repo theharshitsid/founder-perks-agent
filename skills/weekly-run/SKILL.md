@@ -1,6 +1,6 @@
 ---
 name: weekly-run
-description: The full routine for the startup credits agent. Refresh the startup's profile, search for new programs, and summarise what needs attention. Use when the founder says run the agent, do the weekly run, or catch up.
+description: The full routine for Founder Perks Agent. Refresh the startup's profile, search for new programs, and summarise what needs attention. Use when the founder says run the agent, do the weekly run, or catch up.
 ---
 
 # Weekly run

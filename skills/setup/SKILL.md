@@ -1,6 +1,6 @@
 ---
 name: setup
-description: Set up a founder's workspace for the startup credits agent. Interviews the founder once, then creates profile/, grants/, applications/ and inbox/ with their answers, plus a CLAUDE.md with the agent's rules. Use when the founder installs the agent, says "set me up", or when profile/project.md doesn't exist yet.
+description: Set up a founder's workspace for Founder Perks Agent. Interviews the founder once, then creates profile/, grants/, applications/ and inbox/ with their answers, plus a CLAUDE.md with the agent's rules. Use when the founder installs the agent, says "set me up", or when profile/project.md doesn't exist yet.
 ---
 
 # Set up the workspace
@@ -15,7 +15,7 @@ Copy every file from the `templates/` folder next to this SKILL.md into the work
 
 | Template | Goes to |
 |---|---|
-| `CLAUDE.md` | `CLAUDE.md` (if one exists, append the "Startup credits agent" section instead) |
+| `CLAUDE.md` | `CLAUDE.md` (if one exists, append the "Founder Perks Agent" section instead) |
 | `project.md`, `features.md`, `updates.md`, `search.md` | `profile/` |
 | `tracker.md` | `grants/tracker.md` |
 | `grant.md` | `grants/_template.md` |

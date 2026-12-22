@@ -1,4 +1,4 @@
-# Startup Credits Agent
+# Founder Perks Agent
 
 A Claude Code plugin that applies for startup programs the way a careful founder would. It:
 
@@ -15,8 +15,8 @@ Program data comes from [startupcredits.fyi](https://startupcredits.fyi). It tra
 In Claude Code:
 
 ```
-/plugin marketplace add <github-user>/startup-credits-agent
-/plugin install startup-credits-agent@startup-credits-agent
+/plugin marketplace add Harshitsid/founder-perks-agent
+/plugin install founder-perks-agent@founder-perks-agent
 ```
 
 Then make an empty, private folder for your startup, open Claude Code in it, and say:

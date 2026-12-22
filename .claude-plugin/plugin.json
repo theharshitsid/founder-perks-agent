@@ -1,8 +1,23 @@
 {
-  "name": "startup-credits-agent",
+  "name": "founder-perks-agent",
   "version": "0.1.0",
   "description": "An agent for founders: finds grants, cloud/AI credits and accelerators you qualify for, keeps a memory of your startup, drafts applications in plain language, and fills forms for you to review and submit.",
-  "author": { "name": "Harshitsid" },
+  "author": {
+    "name": "Harshitsid",
+    "url": "https://github.com/Harshitsid"
+  },
   "license": "MIT",
-  "keywords": ["startups", "grants", "credits", "accelerators", "founders", "applications"]
+  "keywords": [
+    "startups",
+    "grants",
+    "credits",
+    "accelerators",
+    "founders",
+    "applications"
+  ],
+  "displayName": "Founder Perks Agent",
+  "homepage": "https://github.com/Harshitsid/founder-perks-agent",
+  "repository": "https://github.com/Harshitsid/founder-perks-agent",
+  "privacyPolicyUrl": "https://github.com/Harshitsid/founder-perks-agent#privacy",
+  "icon": ".claude-plugin/icon.png"
 }

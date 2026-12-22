@@ -1,0 +1,6 @@
+.DS_Store
+# Never commit a founder's own workspace into this repo
+profile/
+grants/
+applications/
+inbox/

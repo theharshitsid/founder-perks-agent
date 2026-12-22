@@ -1,0 +1,11 @@
+{
+  "name": "startup-credits-agent",
+  "owner": { "name": "Harshitsid" },
+  "plugins": [
+    {
+      "name": "startup-credits-agent",
+      "source": "./",
+      "description": "Find startup grants, credits and accelerators you qualify for, draft the applications, and fill the forms for you to submit."
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "startupcredits": {
+      "type": "http",
+      "url": "https://startupcredits.fyi/mcp"
+    }
+  }
+}

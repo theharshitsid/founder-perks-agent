@@ -1,6 +1,7 @@
 # Program tracker
 
 Last search: never
+Last inbox check: never
 
 Status values: `new` → `reviewing` → `drafting` → `submitted` → `won` / `rejected`; or `skipped`, `closed`.
 

@@ -13,14 +13,16 @@ description: "The full routine for Founder Perks Agent. Refresh the startup's pr
 Never change files that already exist. Then follow the rules in `profile/rules.md` throughout.
 
 1. Run the `update-project` skill.
-2. Run the `find-programs` skill.
-3. Review the ledger with the `perks-ledger` skill.
-4. Give the founder one short summary:
+2. Run the `check-inbox` skill, if an email connector is available or emails are waiting in `inbox/`.
+3. Run the `find-programs` skill.
+4. Review the ledger with the `perks-ledger` skill.
+5. Give the founder one short summary:
    - **Act this week:** deadlines and age cutoffs in the next 14 days; ledger conditions coming due (e.g. "send Mixpanel data by 2027-03-10"); drafts with open `[NEEDS INPUT]` items.
    - **Credits:** total active value, and anything expiring in the next 60 days.
    - **New this run:** programs added, best fit first.
-   - **Waiting on replies:** programs `submitted` more than 14 days ago with no outcome. Suggest checking the inbox or following up.
+   - **Replies:** actions programs asked for (with deadlines), approvals and rejections found in email.
+   - **Waiting on replies:** programs `submitted` more than 14 days ago with no reply. Suggest a follow-up.
    - **Profile:** what changed.
    - **Blocked:** missing facts, and what each would unlock.
-5. If the folder has version history, commit.
+6. If the folder has version history, commit.
 

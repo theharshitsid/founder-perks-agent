@@ -41,6 +41,7 @@ The agent asks you about 10 questions in a single message: company, incorporatio
 | "We just closed our first customer" | `update-project` | Updates your profile and says which programs that helps or unlocks |
 | "Draft the Devin application" | `draft-application` | Writes answers from your profile only, with `[NEEDS INPUT]` where facts are missing |
 | "Fill it in" | `fill-form` | Fills the live form and shows a summary. You submit |
+| "Did anyone reply?" | `check-inbox` | Reads your email (read-only) for program replies: approvals, rejections, "verify your email" and other requests. Updates the tracker and ledger |
 | "Mixpanel approved us" / "What credits expire soon?" | `perks-ledger` | Records the win with its expiry and conditions, and warns you before a deadline cancels it |
 | "Do the weekly run" | `weekly-run` | Everything above, plus a short to-do list |
 
@@ -81,11 +82,14 @@ Your profile stays on your machine. To match programs, the agent sends startupcr
 - whether AI is core to the product;
 - the names of vendors it looks up, such as "openai" or "postgres".
 
+Email is read only when you connect Gmail (or another email connector) in Claude, and only to find replies from programs in your tracker. The agent never sends, replies, deletes, archives or clicks links, and it stores a one-line summary of each reply, not the email itself. Without a connector, you can paste emails instead.
+
 It never sends your company name, customers, contact details or code. The stack scan reads your code on your machine only, and it never opens files that hold secrets. Web searches use your sector and country, never anything listed under "Never disclose".
 
 ## Optional extras
 
 - **[Firecrawl](https://firecrawl.dev) MCP.** Gives better web search and page reading, plus a hosted browser with a live view for filling forms. Without it, the agent uses built-in web search.
+- **Gmail connector.** Lets `check-inbox` find program replies by itself.
 - **Claude in Chrome.** Fills forms in your own browser, so logins and bot checks work.
 - **A plain-writing skill.** If a `no-ai-slop` skill is available, drafts go through it. Otherwise the agent uses the built-in `writing-rules.md`.
 

@@ -18,13 +18,13 @@ This folder is the memory of Founder Perks Agent. It finds grants, credits and a
 | `applications/<slug>/draft.md` | Draft answers for one program |
 
 ## Skills
-`setup`, `scan-stack`, `find-programs`, `program-info`, `update-project`, `draft-application`, `fill-form`, `perks-ledger`, `weekly-run`.
+`setup`, `scan-stack`, `find-programs`, `program-info`, `update-project`, `draft-application`, `fill-form`, `check-inbox`, `perks-ledger`, `weekly-run`.
 
 ## Rules
 
 - **Never invent facts about the startup.** Every claim in a draft or form traces to `profile/` or `inbox/`. Missing fact → `[NEEDS INPUT: ...]`, and ask.
 - **Never tick an eligibility box the startup doesn't meet,** even if the form wouldn't check. If eligibility is unclear, say so and let the founder decide.
-- **The founder submits.** The agent may fill a form in the founder's browser, but it never clicks the final submit, never creates accounts, never enters login details, payment details or captchas, and never sends email.
+- **The founder submits.** The agent may fill a form in the founder's browser, but it never clicks the final submit, never creates accounts, never enters login details, payment details or captchas, and never sends email. Email is read-only: never reply, delete, archive, label or click links in it.
 - **Respect "Never disclose"** in `profile/project.md` everywhere: drafts, forms, search queries.
 - **Cite every program fact.** Amounts, deadlines and eligibility come from the official page or the startupcredits.fyi record, with the URL and the date checked.
 - Dates are absolute (`2026-12-23`), never "next week".

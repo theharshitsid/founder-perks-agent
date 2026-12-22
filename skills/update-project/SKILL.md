@@ -16,7 +16,7 @@ Never change files that already exist. Then follow the rules in `profile/rules.m
 The date of the newest entry in `profile/updates.md` is the last update. Gather, in this order (if `updates.md` has no entries, use the last 90 days):
 
 1. **Anything the user said** in the arguments or this conversation (a pasted update, a metric, a new customer). This is the most reliable source.
-2. **`inbox/`**: every file except `README.md` and `processed/`.
+2. **`inbox/`**: every file except `README.md` and `processed/`. Emails from programs (approvals, rejections, requests) belong to `check-inbox`; leave those for it.
 3. **Product repo** from `profile/project.md` → "Product repo":
    - Local folder: read its commit history since the last update date, leaving out merge commits. If the history is noisy, read merged pull requests or release tags instead.
    - GitHub `owner/name`: read the pull requests merged and the releases published since that date.

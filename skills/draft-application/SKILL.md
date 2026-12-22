@@ -5,6 +5,8 @@ description: "Draft answers to a grant, credits or accelerator application using
 
 # Draft an application
 
+Follow the rules in `profile/rules.md` throughout. If that file doesn't exist, run the `setup` skill first.
+
 The output is a draft the founder reviews. Nothing gets submitted from this skill.
 
 ## 1. Load
@@ -34,7 +36,7 @@ In the form's order:
 - For simple fields (company name, URL, team size, country), list the value and its source line.
 
 ## 4. Edit for plain language
-If the `no-ai-slop` skill is installed (e.g. `anthropic-skills:no-ai-slop`), run it on the answers. Otherwise apply `writing-rules.md` (next to this file). Then check again:
+If a `no-ai-slop` skill is available, run it on the answers. Otherwise apply `writing-rules.md` (next to this file). Then check again:
 - every limit is still met (count words or characters);
 - no fact was added or changed;
 - every `[NEEDS INPUT]` marker is still there.
@@ -66,4 +68,4 @@ Tell the founder:
 - what you need from them, as exact questions;
 - the deadline.
 
-Offer `fill-form` to put the answers into the live form. Commit if the workspace is a git repo: `applications: draft <slug>`.
+Offer `fill-form` to put the answers into the live form. If the folder has version history, commit: `applications: draft <slug>`.

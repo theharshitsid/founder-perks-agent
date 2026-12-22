@@ -5,6 +5,8 @@ description: "Answer a founder's question about any startup program (AWS Activat
 
 # Program info
 
+Follow the rules in `profile/rules.md` throughout. If that file doesn't exist, run the `setup` skill first.
+
 Answer from sources, never from memory. Program terms change often.
 
 ## 1. Look it up

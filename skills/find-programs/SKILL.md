@@ -5,6 +5,8 @@ description: "Find grants, cloud and AI credits, software perks and accelerators
 
 # Find programs
 
+Follow the rules in `profile/rules.md` throughout. If that file doesn't exist, run the `setup` skill first.
+
 ## 1. Load context
 Read `profile/project.md`, `profile/features.md`, `profile/search.md` and `grants/tracker.md`.
 
@@ -19,7 +21,7 @@ For each row under **Open** in the tracker:
 ## 3. Search
 
 ### 3a. startupcredits.fyi (always first)
-startupcredits.fyi tracks 250+ credit programs, each checked against its official page. Use its MCP server, `startupcredits`, which this plugin installs:
+startupcredits.fyi tracks 250+ credit programs, each checked against its official page. Use its MCP server, `startupcredits`, which comes with this plugin:
 
 1. **`check_eligibility`** with the profile mapped to its fields:
    - `where`: one of `us, canada, uk, eu, europe-other, india, apac, latam, mena, africa`
@@ -85,7 +87,7 @@ Keep it short:
 - **Funnel:** one line, e.g. "N found → N dropped (why) → N added".
 - **Best fits first:** name, value, deadline, one-line reason.
 - **Due soon:** deadlines in the next 30 days.
-- **Unlocks:** facts that would open more programs, e.g. "an accelerator would open 40 partner-only programs worth $X", or "incorporating opens programs for companies under 2 years old".
+- **Unlocks:** facts that would open more programs, e.g. "an accelerator would open 40 partner-only programs", or "incorporating opens programs for companies under 2 years old".
 - **Next step:** offer to draft or fill the top one.
 
-Commit if the workspace is a git repo: `programs: +N new, M updated, K closed`.
+If the folder has version history, commit: `programs: +N new, M updated, K closed`.

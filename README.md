@@ -10,16 +10,9 @@ A Claude Code plugin that applies for startup programs the way a careful founder
 
 Program data comes from [startupcredits.fyi](https://startupcredits.fyi). It tracks 250+ credit programs, each checked against its official page, and the plugin connects to it through its free MCP server. For grants and accelerators the directory doesn't cover, the agent searches the web and verifies every program on its official page.
 
-## Install
+## Get started
 
-In Claude Code:
-
-```
-/plugin marketplace add theharshitsid/founder-perks-agent
-/plugin install founder-perks-agent@founder-perks-agent
-```
-
-Then make an empty, private folder for your startup, open Claude Code in it, and say:
+Add Founder Perks Agent from Anthropic's plugin directory. Then make an empty, private folder for your startup, open Claude Code in it, and say:
 
 ```
 set me up
@@ -41,7 +34,7 @@ The agent asks you about 10 questions in a single message: company, incorporatio
 ## Your workspace
 
 ```
-CLAUDE.md                the agent's rules
+profile/rules.md         the agent's rules
 profile/project.md       your startup: product, traction, team, legal facts
 profile/features.md      what the product does, with ship dates
 profile/updates.md       dated changelog
@@ -58,7 +51,7 @@ These are plain Markdown files, so you can read and edit them yourself. Keep the
 
 - **No invented facts.** Every claim traces to your profile. Gaps become `[NEEDS INPUT]`.
 - **No stretched eligibility.** It won't tick a box you don't meet, and it flags borderline rules for you to decide.
-- **You submit.** It never presses Submit, creates accounts, enters passwords or payment details, solves captchas, or sends email.
+- **You submit.** It never presses Submit, creates accounts, enters login details or payment details, solves captchas, or sends email.
 - **Sources for every program fact**, with the date checked.
 - **Never disclose** means never: names you mark private stay out of drafts, forms and searches.
 
@@ -78,7 +71,7 @@ It never sends your company name, customers or contact details. Web searches use
 
 - **[Firecrawl](https://firecrawl.dev) MCP.** Gives better web search and page reading, plus a hosted browser with a live view for filling forms. Without it, the agent uses built-in web search.
 - **Claude in Chrome.** Fills forms in your own browser, so logins and bot checks work.
-- **A plain-writing skill.** If a `no-ai-slop` skill is installed, drafts go through it. Otherwise the agent uses the built-in `writing-rules.md`.
+- **A plain-writing skill.** If a `no-ai-slop` skill is available, drafts go through it. Otherwise the agent uses the built-in `writing-rules.md`.
 
 ## Credits
 

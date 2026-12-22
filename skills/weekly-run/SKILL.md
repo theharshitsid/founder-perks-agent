@@ -5,6 +5,8 @@ description: "The full routine for Founder Perks Agent. Refresh the startup's pr
 
 # Weekly run
 
+Follow the rules in `profile/rules.md` throughout. If that file doesn't exist, run the `setup` skill first.
+
 1. Run the `update-project` skill.
 2. Run the `find-programs` skill.
 3. Give the founder one short summary:
@@ -13,6 +15,5 @@ description: "The full routine for Founder Perks Agent. Refresh the startup's pr
    - **Waiting on replies:** programs `submitted` more than 14 days ago with no outcome. Suggest checking the inbox or following up.
    - **Profile:** what changed.
    - **Blocked:** missing facts, and what each would unlock.
-4. Commit if the workspace is a git repo.
+4. If the folder has version history, commit.
 
-To run it on a schedule, the founder can use Claude Code's `/schedule` or `/loop`.

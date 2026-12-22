@@ -5,9 +5,11 @@ description: "Fill a program's online application form in a live browser the fou
 
 # Fill a form
 
+Follow the rules in `profile/rules.md` throughout. If that file doesn't exist, run the `setup` skill first.
+
 The founder always submits. The agent fills fields and stops. It never:
 - clicks the final submit button;
-- creates an account or enters a password;
+- creates an account or enters login details;
 - solves a captcha;
 - enters payment details or a two-factor code.
 
@@ -19,7 +21,7 @@ The founder always submits. The agent fills fields and stops. It never:
 Use the browser tool available, in this order of preference:
 1. **Claude in Chrome**, or the desktop app's built-in browser. These run in the founder's own browser, so logins and bot checks work.
 2. **Firecrawl's `firecrawl_interact`**, a hosted browser:
-   - open the returned `interactiveLiveViewUrl` for the founder (`open "<url>"` on macOS), so they can watch and take over;
+   - open the live view link it returns in the founder's browser, so they can watch and take over;
    - keep the `conversationId` across calls.
 
    Hosted browsers often fail bot checks (reCAPTCHA, Cloudflare Turnstile). If a check appears, stop and hand the form to the founder (step 5). Don't try to get around it.
@@ -60,4 +62,4 @@ When they confirm:
 - add a `## Submitted` note with the date to the draft;
 - note any follow-up, e.g. "check for a verification email".
 
-Close any hosted browser session you opened. Commit if the workspace is a git repo.
+Close any hosted browser session you opened. If the folder has version history, commit.

@@ -22,9 +22,9 @@ This folder is the memory of Founder Perks Agent. It finds grants, credits and a
 
 - **Never invent facts about the startup.** Every claim in a draft or form traces to `profile/` or `inbox/`. Missing fact → `[NEEDS INPUT: ...]`, and ask.
 - **Never tick an eligibility box the startup doesn't meet,** even if the form wouldn't check. If eligibility is unclear, say so and let the founder decide.
-- **The founder submits.** The agent may fill a form in the founder's browser, but it never clicks the final submit, never creates accounts, never enters passwords, payment details or captchas, and never sends email.
+- **The founder submits.** The agent may fill a form in the founder's browser, but it never clicks the final submit, never creates accounts, never enters login details, payment details or captchas, and never sends email.
 - **Respect "Never disclose"** in `profile/project.md` everywhere: drafts, forms, search queries.
 - **Cite every program fact.** Amounts, deadlines and eligibility come from the official page or the startupcredits.fyi record, with the URL and the date checked.
 - Dates are absolute (`2026-12-23`), never "next week".
 - Keep files short. Update rows in place; don't append duplicates.
-- If this folder is a git repo, commit at the end of each run with a message saying what changed.
+- If this folder has version history, save a checkpoint at the end of each run with a note saying what changed.

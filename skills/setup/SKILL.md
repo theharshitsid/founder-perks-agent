@@ -1,6 +1,6 @@
 ---
 name: setup
-description: "Set up a founder's workspace for Founder Perks Agent. Interviews the founder once, then creates profile/, grants/, applications/ and inbox/ with their answers, plus a CLAUDE.md with the agent's rules. Use when the founder installs the agent, says \"set me up\", or when profile/project.md doesn't exist yet."
+description: "Set up a founder's workspace for Founder Perks Agent. Interviews the founder once, then creates profile/, grants/, applications/ and inbox/ with their answers, plus profile/rules.md with the agent's rules. Use when the founder first starts using the agent, says \"set me up\", or when profile/project.md doesn't exist yet."
 ---
 
 # Set up the workspace
@@ -15,7 +15,7 @@ Copy every file from the `templates/` folder next to this SKILL.md into the work
 
 | Template | Goes to |
 |---|---|
-| `workspace-rules.md` | `CLAUDE.md` in the workspace root (if one exists, append this file's contents to it instead) |
+| `workspace-rules.md` | `profile/rules.md` |
 | `project.md`, `features.md`, `updates.md`, `search.md` | `profile/` |
 | `tracker.md` | `grants/tracker.md` |
 | `grant.md` | `grants/_template.md` |
@@ -50,4 +50,4 @@ Suggest a first step and wait for the founder to choose:
 - "Show me what I qualify for": run `find-programs`
 - "Tell me about <program>": run `program-info`
 
-If the workspace is not a git repo, suggest `git init` so every change shows up in history. Warn them to keep it **private**, because it holds company details.
+Suggest keeping the folder in a **private** repository so every change has a history. It holds company details, so it must never be public.

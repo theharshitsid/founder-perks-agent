@@ -1,4 +1,4 @@
-# Search settings
+# Search preferences
 
 ## Regions to cover
 - TODO (e.g. "Global programs first, then India")

@@ -5,14 +5,16 @@ description: "Fold new information about the startup into its memory files (prof
 
 # Update project memory
 
+Follow the rules in `profile/rules.md` throughout. If that file doesn't exist, run the `setup` skill first.
+
 ## 1. Find what's new since the last update
 The date of the newest entry in `profile/updates.md` is the last update. Gather, in this order (if `updates.md` has no entries, use the last 90 days):
 
 1. **Anything the user said** in the arguments or this conversation (a pasted update, a metric, a new customer). This is the most reliable source.
 2. **`inbox/`**: every file except `README.md` and `processed/`.
 3. **Product repo** from `profile/project.md` → "Product repo":
-   - Local path → `git -C <path> log --since=<last update date> --no-merges --pretty='%h %ad %s' --date=short`, and look at merged PRs or tags if the history is noisy.
-   - GitHub `owner/name` → `gh pr list -R owner/name --state merged --search "merged:>=<date>"` and `gh release list -R owner/name`.
+   - Local folder: read its commit history since the last update date, leaving out merge commits. If the history is noisy, read merged pull requests or release tags instead.
+   - GitHub `owner/name`: read the pull requests merged and the releases published since that date.
    - If it's still `TODO`, skip it and mention that in the report.
 
 ## 2. Turn raw changes into facts
@@ -38,4 +40,4 @@ Group many commits about one thing into one feature. If it's unclear whether som
 - **Eligibility changes** (new funding, incorporation, an accelerator, a new tool): update the legal facts. Then check **Not yet eligible** in the tracker; anything that's now unlocked goes back to Open as `new`.
 
 ## 4. Report
-List what changed in the profile. Then name which open programs in `grants/tracker.md` this news helps (e.g. a new traction number for a draft) and which it unlocks or rules out. Commit if the workspace is a git repo: `profile: <short summary>`.
+List what changed in the profile. Then name which open programs in `grants/tracker.md` this news helps (e.g. a new traction number for a draft) and which it unlocks or rules out. If the folder has version history, commit: `profile: <short summary>`.

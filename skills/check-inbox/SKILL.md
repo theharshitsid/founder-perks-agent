@@ -18,7 +18,7 @@ This skill only reads. It never:
 - deletes, archives, labels or marks anything read;
 - opens or clicks a link in an email, including verification links (the founder clicks those);
 - copies a whole email into the workspace (store a one-line summary and the date only);
-- reads email unrelated to the programs below.
+- reads email unrelated to startup programs: open only messages from the funders below, or that the broad search in step 3 shows are replies from a startup program.
 
 ## 1. Find the email source
 In this order:
@@ -57,7 +57,7 @@ If an email asks for something the profile can't answer, list it as `[NEEDS INPU
 ## 5. Write
 - Update `grants/tracker.md` rows in place, and set `Last inbox check:` to today's date.
 - Add one line per change to `profile/updates.md` under today's date, e.g. `- Mixpanel: approved, Startup Plan 12 months (email, 2027-01-04)`.
-- Move processed files in `inbox/` to `inbox/processed/`.
+- Move processed files in `inbox/` to `inbox/processed/`. They are the founder's own files: never delete them, and tell the founder they can delete them once processed.
 
 ## 6. Report
 Lead with **actions needed** and their deadlines, then approvals and rejections, then what's still waiting with no reply after 14 days (suggest a polite follow-up the founder can send). Keep it short. If the folder has version history, commit: `inbox: <short summary>`.

@@ -30,7 +30,7 @@ For each row under **Open** in the tracker:
 ### 3a. startupcredits.fyi (always first)
 startupcredits.fyi tracks 250+ credit programs, each checked against its official page. Use its MCP server, `startupcredits`, which comes with this plugin:
 
-1. **`check_eligibility`** with the profile mapped to its fields:
+1. **`check_eligibility`** with the profile mapped to its fields. Send only these bands, never the company name, customers, contact details or code:
    - `where`: one of `us, canada, uk, eu, europe-other, india, apac, latam, mena, africa`
    - `incorporated`: true or false
    - `raised`: `0, under-500k, 500k-1m, 1m-3m, 3m-5m, 5m-10m, 10m-25m, 25m-50m, 50m-plus`
@@ -53,7 +53,7 @@ startupcredits.fyi covers credits and perks, not government grants, foundations 
 - `accelerator applications open <region> <sector>`
 - the incorporation country's startup schemes (and the registrations they need)
 
-Use whatever search tool is available (Firecrawl, WebSearch). Prefer results from the last 12 months.
+Use whatever search tool is available (Firecrawl, WebSearch). Prefer results from the last 12 months. Queries use the sector, country and program names only: never the company name, customer names, or anything under **Never disclose**.
 
 Skip anything already in the tracker (match by funder + program) unless it has a new round. Skip anything under "Already applied" in `search.md`.
 

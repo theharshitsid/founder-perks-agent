@@ -73,18 +73,14 @@ These are plain Markdown files, so you can read and edit them yourself. Keep the
 
 ## Privacy
 
-Your profile stays on your machine. To match programs, the agent sends startupcredits.fyi's MCP server a few coarse details:
-- region;
-- funding band;
-- company age band;
-- team-size band;
-- whether you're incorporated or VC-backed;
-- whether AI is core to the product;
-- the names of vendors it looks up, such as "openai" or "postgres".
+The agent keeps everything in plain files in your folder. It has no server of its own and collects nothing. Here is what leaves your machine, and where it goes:
 
-Email is read only when you connect Gmail (or another email connector) in Claude, and only to find replies from programs in your tracker. The agent never sends, replies, deletes, archives or clicks links, and it stores a one-line summary of each reply, not the email itself. Without a connector, you can paste emails instead.
-
-It never sends your company name, customers, contact details or code. The stack scan reads your code on your machine only, and it never opens files that hold secrets. Web searches use your sector and country, never anything listed under "Never disclose".
+- **Claude.** As in any Claude Code session, the files, code and emails the agent reads are sent to Claude to be processed, under your agreement with Anthropic.
+- **startupcredits.fyi.** To match programs, its MCP server gets a few coarse details: region, funding band, company age band, team-size band, whether you're incorporated or VC-backed, whether AI is core to the product, and the names of vendors it looks up, such as "openai" or "postgres". It never gets your company name, customers, contact details or code.
+- **Web search.** Queries use your sector, country and program names. They never include your company name, your customers, or anything under "Never disclose". If the Firecrawl extra is installed, searches and page reads go through Firecrawl.
+- **Application forms.** When you ask the agent to fill a form, your answers (company name, contact email and the rest of the draft) go to that program's website, as they would if you typed them. With Claude in Chrome, the form is filled in your own browser. Before using Firecrawl's hosted browser instead, the agent asks you, because your answers then pass through Firecrawl.
+- **Email**, only if you connect an email connector such as Gmail. Since the last check, the agent searches for replies from programs in your tracker and ledger, plus one search for startup-program replies you may have missed. It only reads: it never sends, replies, deletes, archives, labels or clicks links. It writes a one-line summary of each relevant reply to your files, not the email. Emails you save into `inbox/` yourself are moved to `inbox/processed/` after reading and stay there until you delete them.
+- **Your code.** `scan-stack` and `update-project` read the local folder or GitHub repository you name, inside your Claude session. Code is never sent to startupcredits.fyi, search engines or forms. The stack scan never opens files that hold secrets, and it records vendor and variable names, never values.
 
 ## Optional extras
 

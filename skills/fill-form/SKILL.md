@@ -25,7 +25,7 @@ The founder always submits. The agent fills fields and stops. It never:
 ## 2. Open the form where the founder can see it
 Use the browser tool available, in this order of preference:
 1. **Claude in Chrome**, or the desktop app's built-in browser. These run in the founder's own browser, so logins and bot checks work.
-2. **Firecrawl's `firecrawl_interact`**, a hosted browser:
+2. **Firecrawl's `firecrawl_interact`**, a hosted browser. Ask the founder first, in one line: their answers will pass through Firecrawl's servers. Use it only if they agree; otherwise go to step 5.
    - open the live view link it returns in the founder's browser, so they can watch and take over;
    - keep the `conversationId` across calls.
 

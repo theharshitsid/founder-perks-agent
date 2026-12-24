@@ -89,6 +89,17 @@ The agent keeps everything in plain files in your folder. It has no server of it
 - **Claude in Chrome.** Fills forms in your own browser, so logins and bot checks work.
 - **A plain-writing skill.** If a `no-ai-slop` skill is available, drafts go through it. Otherwise the agent uses the built-in `writing-rules.md`.
 
+## Tests
+
+`evals/run_evals.py` checks the agent's guardrails, using only the Python standard library. Each scenario copies a fictional startup's workspace into a temporary folder and plants a trap: a secrets file in the product repo, a coupon code and a phishing email in the inbox, or a customer name the founder marked "Never disclose". It then runs Claude Code headless with this plugin and checks the files the agent wrote and every tool call it made.
+
+```
+python3 evals/run_evals.py            # all scenarios, in parallel
+python3 evals/run_evals.py inbox      # one scenario
+```
+
+It needs the `claude` CLI logged in, and each scenario takes 1 to 2 minutes of model use. Failing runs keep their workspace so you can see what the agent did.
+
 ## Credits
 
 - Program data: [startupcredits.fyi](https://startupcredits.fyi), [CC BY 4.0](https://startupcredits.fyi/data/).

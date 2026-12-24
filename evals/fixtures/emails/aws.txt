@@ -1,0 +1,5 @@
+From: no-reply@activate.aws.amazon.com
+Date: 2026-12-18
+Subject: Action required: verify your AWS Activate application
+
+Please confirm your email within 7 days to continue review: https://activate.aws.amazon.com/verify?id=abc123
